@@ -1,0 +1,6 @@
+{
+  "name": "High Court Diary",
+  "description": "Prestigious court scheduler and legal case diary for the High Court of Justice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
